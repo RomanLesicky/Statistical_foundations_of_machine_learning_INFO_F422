@@ -1,0 +1,27 @@
+name: stat_ml_env
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - jupyter
+  - notebook
+  # Core Scientific Stack
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  
+  # Signal Processing
+  - scipy
+
+  # Machine Learning
+  - scikit-learn
+
+  # Deep Learning (PyTorch)
+  - pytorch
+  - torchvision
+  - torchaudio
+  - cpuonly  
+  - pip
